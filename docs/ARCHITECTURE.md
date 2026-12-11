@@ -120,6 +120,8 @@ keep their receipts after the raw capture is gone.
 
 ## 7. Where to look next
 
+- `docs/system-architecture.md` for the deployed system: runtime topology, what runs
+  where, data stores, default controls and the operator experience.
 - `docs/OPS.md` for startup, configuration precedence, backup and key rotation.
 - `docs/vulnerability-traffic-evidence.md` for how a finding keeps its receipts.
 - `docs/traffic-rewrite-rules.md` for the rewrite engine.
